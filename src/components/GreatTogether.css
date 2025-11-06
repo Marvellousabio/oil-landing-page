@@ -1,0 +1,144 @@
+.great-together {
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 0;
+  color: white;
+  position: relative;
+}
+
+.great-together::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.great-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.great-text {
+  flex: 1;
+  padding-right: 2rem;
+}
+
+.great-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.great-text h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.great-text p {
+  margin-bottom: 2rem;
+}
+
+.cta-btn {
+  background: yellow;
+  color: black;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.great-stats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.progress-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: conic-gradient(yellow 0% var(--percent), transparent var(--percent) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progress-circle::before {
+  content: '';
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.percent {
+  position: relative;
+  z-index: 1;
+  font-weight: bold;
+  color: black;
+}
+
+.stat-text h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.stat-text p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .great-content {
+    flex-direction: column;
+  }
+  .great-text {
+    padding-right: 0;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .stat-item {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .great-together {
+    padding: 2rem 0;
+  }
+  .great-text h2 {
+    font-size: 1.2rem;
+  }
+  .great-text h3 {
+    font-size: 1.3rem;
+  }
+  .stat-item {
+    gap: 0.5rem;
+  }
+  .progress-circle {
+    width: 60px;
+    height: 60px;
+  }
+  .progress-circle::before {
+    width: 45px;
+    height: 45px;
+  }
+}
